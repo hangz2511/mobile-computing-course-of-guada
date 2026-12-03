@@ -1,0 +1,23 @@
+# 操作系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+
+# 临时文件
+*.tmp
+*.bak
+~$*
+
+# 个人环境
+.workbuddy/
+.env
+
+# 如果这个目录被并入更大的仓库，阻止课件与个人材料进入版本库
+*.pptx
+*.ppt
+*.pdf
+*.doc
+*.docx
