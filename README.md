@@ -17,7 +17,7 @@
 熟悉命令行的：
 
 ```bash
-git clone https://github.com/用户名/mobile-computing-guide.git
+git clone https://github.com/hangz2511/mobile-computing-guide.git
 ```
 
 ## 2. 打开一个能读文件夹的 AI
